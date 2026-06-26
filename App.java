@@ -36,9 +36,10 @@ public class App {
                             Escolha a opção desejada:
 
                             1 - Adicionar tarefa
-                            2 - Ver lista
-                            3 - Remover tarefa
+                            2 - Ver sua lista
+                            3 - Deletar um item da lista
                             4 - Sair da lista
+                            
                             """);
 
                             opcao = inUser.nextInt();
